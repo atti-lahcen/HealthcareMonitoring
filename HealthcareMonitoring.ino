@@ -106,7 +106,7 @@ void loop() {
   lcd.print(spo2);
   lcd.print("% ");
 
-  // Buzzer Alert (e.g., if temperature is too high)
+  // Buzzer Alert
   if (temperature > 37.5) {
     digitalWrite(BUZZER_PIN, HIGH);
     delay(500);
